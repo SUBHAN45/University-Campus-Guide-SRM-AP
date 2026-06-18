@@ -289,12 +289,13 @@ Add screenshots of your project here.
 Full Stack Developer passionate about building practical web applications using modern technologies.
 
 **GitHub:** https://github.com/SUBHAN45
+**LinkedIN:** https://www.linkedin.com/in/subhan-shaik-g45
 
 ---
 
 ## 📄 License
 
-This project is licensed under the Apapche License.
+This project is licensed under the Apache License.
 
 ---
 
